@@ -1,0 +1,9 @@
+#EXTM3U
+#EXTINF:-1 group-title="Test Playlist",BIRINCI SINIF
+https://css.d6e3ess6e065r5.help//beyin1/tracks-v1a1/mono.m3u8
+#EXTINF:-1 group-title="Test Playlist",IKINCI SINIF
+https://css.d6e3ess6e065r5.help//b2/tracks-v1a1/mono.m3u8
+#EXTINF:-1 group-title="Test Playlist",UCUNCU SINIF
+https://css.d6e3ess6e065r5.help//bm1/tracks-v1a1/mono.m3u8
+#EXTINF:-1 group-title="Test Playlist",DORDUNCU SINIF
+https://css.d6e3ess6e065r5.help//bm2/tracks-v1a1/mono.m3u8
