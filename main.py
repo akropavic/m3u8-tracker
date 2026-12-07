@@ -3,10 +3,10 @@ import asyncio
 from playwright.async_api import async_playwright
 
 PAGES = {
-    "BIRINCI SINIF": "https://selcuksports180.top/matches?id=bein-sports-1",
-    "IKINCI SINIF": "https://selcuksports180.top/matches?id=bein-sports-2",
-    "UCUNCU SINIF": "https://selcuksports180.top/matches?id=bein-sports-max-1",
-    "DORDUNCU SINIF": "https://selcuksports180.top/matches?id=bein-sports-max-2",
+    "BIRINCI SINIF": "https://selcuksports181.top/matches?id=bein-sports-1",
+    "IKINCI SINIF": "https://selcuksports181.top/matches?id=bein-sports-2",
+    "UCUNCU SINIF": "https://selcuksports181.top/matches?id=bein-sports-max-1",
+    "DORDUNCU SINIF": "https://selcuksports181.top/matches?id=bein-sports-max-2",
 }
 
 async def main():
