@@ -1,12 +1,12 @@
 # BIRINCI SINIF
-https://ds.d93277a9ds0ek90.help//beyins1/tracks-v1a1/mono.m3u8
+https://arda.kfsdgksdgstr1.help//beyins1/tracks-v1a1/mono.m3u8
 
 # IKINCI SINIF
-https://ds.d93277a9ds0ek90.help//b2/tracks-v1a1/mono.m3u8
+https://arda.kfsdgksdgstr1.help//b2/tracks-v1a1/mono.m3u8
 
 # UCUNCU SINIF
-https://ds.d93277a9ds0ek90.help//bm1/tracks-v1a1/mono.m3u8
+https://arda.kfsdgksdgstr1.help//bm1/tracks-v1a1/mono.m3u8
 
 # DORDUNCU SINIF
-https://ds.d93277a9ds0ek90.help//bm2/tracks-v1a1/mono.m3u8
+https://arda.kfsdgksdgstr1.help//bm2/tracks-v1a1/mono.m3u8
 
